@@ -2,6 +2,8 @@
 
 Keeps score for the trick-taking card game Wizard, from the bids to the final ranking.
 
+**[Open the live demo](https://vincentfreund.github.io/wizard-tracker/)**
+
 ![Standings with sample games](docs/screenshot.png)
 
 ## What it does
